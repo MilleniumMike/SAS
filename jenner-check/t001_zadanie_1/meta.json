@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_zadanie_1",
+  "source_file": "\u0417\u0430\u0434\u0430\u043d\u0438\u0435 1.sas",
+  "source_blob_sha": "638fd1452b16c1126495544506e4dd4d723cab24",
+  "source_commit": "1419883ace0db78da691f3efe920fdae3197409f",
+  "notes": "script byte-identical to upstream; inline data / no external inputs"
+}
